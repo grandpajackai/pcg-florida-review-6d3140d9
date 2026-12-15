@@ -60,6 +60,7 @@ body.focus .wt-head .eyebrow,body.focus .wt-head h1,body.focus .wt-head .lede{di
 body.focus .wt-head .row{margin-top:0!important;gap:8px;align-items:center;flex-wrap:nowrap}
 body.focus .wt-head .btn{padding:7px 12px;min-height:34px;font-size:13.5px;white-space:nowrap}
 body.focus .wt-head #progtext{font-size:12.5px;margin-left:auto;white-space:nowrap}
+@media (max-width:389px){body.focus .wt-head #progtext{min-width:0;white-space:normal;text-align:right;line-height:1.2}}
 body.focus .wt-head .prog{margin-top:6px;height:4px}
 body.focus .step.cur{min-height:calc(100vh - 150px);align-content:start}}
 @media (max-width:860px){.step{grid-template-columns:1fr;gap:16px}.step .n{font-size:42px}}
